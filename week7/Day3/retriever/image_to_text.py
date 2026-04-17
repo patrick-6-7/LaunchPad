@@ -81,7 +81,17 @@ def display_results(results):
 
 
 if __name__ == "__main__":
-    image_path = "/home/prateek/Prateek/LaunchPad/week7/Day3/data/Raw/image_data/exchangeCommession_page6_img1.jpeg"
+    image_dir = os.path.join(CURR_DIR, "../data/Raw/image_data")
+    image_files = [
+        os.path.join(image_dir, file_name)
+        for file_name in os.listdir(image_dir)
+        if file_name.lower().endswith((".png", ".jpg", ".jpeg", ".webp", ".bmp", ".gif"))
+    ]
+
+    if not image_files:
+        raise FileNotFoundError(f"No images found in {image_dir}")
+
+    image_path = image_files[0]
     
     results = search_text_by_image(image_path, top_k=5)
     display_results(results)

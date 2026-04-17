@@ -11,6 +11,7 @@ from pathlib import Path
 
 CURR_DIR = os.path.dirname(os.path.abspath(__file__))
 load_dotenv(Path(CURR_DIR).parent / ".env")
+QDRANT_URL = os.environ.get("qdranturl")
     
 def stable_id(text): #imagepath(for images) and  ocr + caption text() for text documents
     hash_bytes = hashlib.sha256(text.encode("utf-8")).digest()[:16]

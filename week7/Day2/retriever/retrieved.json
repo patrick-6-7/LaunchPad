@@ -1,10 +1,10 @@
 [
   {
-    "id": "a58188b6-2da5-3625-671c-e17d516c029f",
+    "id": "f5a06f58-6df3-3f61-4479-0fb9e60758b8",
     "content": "Machine learning is a subset of artificial intelligence focused on learning from data.\nSupervised learning uses labeled datasets to train predictive models.\nUnsupervised learning discovers hidden patterns in unlabeled data.\nReinforcement learning trains agents using rewards and penalties.\nA dataset is usually split into training, validation, and test sets.\nFeatures are individual measurable properties of the data.\nLabels represent the expected output in supervised learning.\nLinear regression is used to predict continuous values.\nLogistic regression is commonly used for binary classification.\nDecision trees split data based on feature thresholds.\nRandom forests combine multiple decision trees to improve accuracy.\nGradient boosting builds models sequentially to reduce errors.",
     "metadata": {
-      "source": "/home/prateek/Prateek/LaunchPad/week7/Day2/pipelines/../data/Raw/text_data/machine_learning.txt",
-      "doc_index": 2138,
+      "source": "D:\\Hestabit\\LaunchPad\\week7\\Day2\\pipelines\\..\\data\\Raw\\text_data\\machine_learning.txt",
+      "doc_index": 2129,
       "content_length": 784
     },
     "similarity_score": 0.8333334,
@@ -12,51 +12,51 @@
     "rank": 1
   },
   {
-    "id": "b5bdc54a-af1d-23ed-ed9a-a7ceb0f54dea",
+    "id": "a87d3023-5334-3d90-df0a-6dbecc1dfd4f",
     "content": "Privacy is important when handling sensitive data.\nFederated learning trains models without sharing raw data.\nEdge ML runs models on local devices.\nScalability is crucial for large ML systems.\nMachine learning continues to evolve rapidly.",
     "metadata": {
-      "source": "/home/prateek/Prateek/LaunchPad/week7/Day2/pipelines/../data/Raw/text_data/machine_learning.txt",
-      "doc_index": 2146,
+      "source": "D:\\Hestabit\\LaunchPad\\week7\\Day2\\pipelines\\..\\data\\Raw\\text_data\\machine_learning.txt",
+      "doc_index": 2137,
       "content_length": 238
     },
-    "similarity_score": 0.6111111,
-    "rrf_score": 0.6111111,
+    "similarity_score": 0.5909091,
+    "rrf_score": 0.5909091,
     "rank": 2
   },
   {
-    "id": "a36fc3ae-69ff-9880-4ffc-da6476ab1c2d",
-    "content": "Random forests combine multiple decision trees to improve accuracy.\nGradient boosting builds models sequentially to reduce errors.\nOverfitting occurs when a model memorizes training data.\nUnderfitting happens when a model is too simple to learn patterns.\nRegularization techniques help prevent overfitting.\nL1 regularization is also known as Lasso regression.\nL2 regularization is referred to as Ridge regression.\nNeural networks are inspired by the structure of the human brain.\nA perceptron is the basic unit of a neural network.\nDeep learning uses neural networks with many hidden layers.\nActivation functions introduce non-linearity into models.\nReLU is a widely used activation function in deep learning.\nSigmoid functions map values between zero and one.",
+    "id": "e3754b2a-07ef-1a1b-7c78-331334c69668",
+    "content": "Optimization algorithms include Adam, SGD, and RMSprop.\nFeature scaling improves model convergence and stability.\nNormalization scales data between a fixed range.\nStandardization centers data around zero mean.\nDimensionality reduction reduces the number of input features.\nPrincipal Component Analysis is a popular reduction technique.\nK-means clustering groups similar data points together.\nThe value of K determines the number of clusters.\nDistance metrics affect clustering performance.\nCosine similarity is used in text-based machine learning.\nNatural language processing applies ML to human language.\nTokenization splits text into smaller units.\nWord embeddings represent words as numerical vectors.\nTF-IDF measures word importance in documents.",
     "metadata": {
-      "source": "/home/prateek/Prateek/LaunchPad/week7/Day2/pipelines/../data/Raw/text_data/machine_learning.txt",
-      "doc_index": 2139,
-      "content_length": 760
+      "source": "D:\\Hestabit\\LaunchPad\\week7\\Day2\\pipelines\\..\\data\\Raw\\text_data\\machine_learning.txt",
+      "doc_index": 2132,
+      "content_length": 750
     },
-    "similarity_score": 0.4166667,
-    "rrf_score": 0.4166667,
+    "similarity_score": 0.375,
+    "rrf_score": 0.375,
     "rank": 3
   },
   {
-    "id": "3a414e3b-34f6-c11f-8cb7-2791ea60ca78",
-    "content": "Optimization algorithms include Adam, SGD, and RMSprop.\nFeature scaling improves model convergence and stability.\nNormalization scales data between a fixed range.\nStandardization centers data around zero mean.\nDimensionality reduction reduces the number of input features.\nPrincipal Component Analysis is a popular reduction technique.\nK-means clustering groups similar data points together.\nThe value of K determines the number of clusters.\nDistance metrics affect clustering performance.\nCosine similarity is used in text-based machine learning.\nNatural language processing applies ML to human language.\nTokenization splits text into smaller units.\nWord embeddings represent words as numerical vectors.\nTF-IDF measures word importance in documents.",
+    "id": "7112e083-4a86-5d6b-ea5b-d5c176937e1e",
+    "content": "Tokenization splits text into smaller units.\nWord embeddings represent words as numerical vectors.\nTF-IDF measures word importance in documents.\nTransformers are widely used in modern NLP models.\nAttention mechanisms help models focus on relevant data.\nLarge language models are trained on massive datasets.\nFine-tuning adapts pre-trained models to specific tasks.\nTransfer learning reduces training time and data needs.\nComputer vision enables machines to interpret images.\nConvolutional neural networks are used in image tasks.\nFilters in CNNs detect edges and textures.\nPooling layers reduce spatial dimensions.\nObject detection identifies items within an image.\nImage classification assigns labels to images.\nData augmentation increases training data diversity.",
     "metadata": {
-      "source": "/home/prateek/Prateek/LaunchPad/week7/Day2/pipelines/../data/Raw/text_data/machine_learning.txt",
-      "doc_index": 2141,
-      "content_length": 750
+      "source": "D:\\Hestabit\\LaunchPad\\week7\\Day2\\pipelines\\..\\data\\Raw\\text_data\\machine_learning.txt",
+      "doc_index": 2133,
+      "content_length": 765
     },
-    "similarity_score": 0.4166667,
-    "rrf_score": 0.4166667,
+    "similarity_score": 0.36666667,
+    "rrf_score": 0.36666667,
     "rank": 4
   },
   {
-    "id": "195df6aa-a364-881d-1b04-f53a56605a16",
-    "content": "Tokenization splits text into smaller units.\nWord embeddings represent words as numerical vectors.\nTF-IDF measures word importance in documents.\nTransformers are widely used in modern NLP models.\nAttention mechanisms help models focus on relevant data.\nLarge language models are trained on massive datasets.\nFine-tuning adapts pre-trained models to specific tasks.\nTransfer learning reduces training time and data needs.\nComputer vision enables machines to interpret images.\nConvolutional neural networks are used in image tasks.\nFilters in CNNs detect edges and textures.\nPooling layers reduce spatial dimensions.\nObject detection identifies items within an image.\nImage classification assigns labels to images.\nData augmentation increases training data diversity.",
+    "id": "fee10431-6051-65c2-19d8-751ed86f5ec3",
+    "content": "ReLU is a widely used activation function in deep learning.\nSigmoid functions map values between zero and one.\nSoftmax is often used in multi-class classification problems.\nBackpropagation is used to update neural network weights.\nGradient descent optimizes model parameters by minimizing loss.\nThe learning rate controls how fast a model learns.\nBatch size defines how many samples are processed at once.\nEpochs represent one complete pass through the training data.\nLoss functions measure how wrong a modelâ€™s predictions are.\nMean squared error is common for regression tasks.\nCross-entropy loss is popular for classification problems.\nOptimization algorithms include Adam, SGD, and RMSprop.\nFeature scaling improves model convergence and stability.",
     "metadata": {
-      "source": "/home/prateek/Prateek/LaunchPad/week7/Day2/pipelines/../data/Raw/text_data/machine_learning.txt",
-      "doc_index": 2142,
-      "content_length": 765
+      "source": "D:\\Hestabit\\LaunchPad\\week7\\Day2\\pipelines\\..\\data\\Raw\\text_data\\machine_learning.txt",
+      "doc_index": 2131,
+      "content_length": 753
     },
-    "similarity_score": 0.34285715,
-    "rrf_score": 0.34285715,
+    "similarity_score": 0.33333334,
+    "rrf_score": 0.33333334,
     "rank": 5
   }
 ]

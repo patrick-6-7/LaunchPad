@@ -26,7 +26,10 @@ def generate_text_embeddings(texts):
             
             inputs = {k: v.to("cpu") for k, v in inputs.items()}
             tensor = model.get_text_features(**inputs)
-            embedding = tensor.pooler_output
+            if hasattr(tensor, "pooler_output"):
+                embedding = tensor.pooler_output
+            else:
+                embedding = tensor
             embedding = embedding / embedding.norm(p=2, dim=-1, keepdim=True)
             embeddings.append(embedding.cpu().numpy())
 

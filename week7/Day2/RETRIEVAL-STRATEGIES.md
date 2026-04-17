@@ -1,3 +1,10 @@
+# FLow 
+0. Keep Only Raw Data And delete any other files if exist before running.
+1. ```python ./Day2/pipelines/ingest.py```
+2. ```python ./Day2/embeddings/embedder.py```
+3. ```python ./Day2/VectorStore/qdrant.py```
+4. ```python ./Day2/retriever/query_engine.py``` or ```python ./Day2/retriever/hybrid_retriever.py```
+
 ## Retrieval Strategies
 
 This project implements a hybrid retrieval pipeline for RAG, combining **dense vector search** with **sparse BM25 search** and fusing results using **Reciprocal Rank Fusion (RRF)**. It includes data ingestion, chunking, embedding generation, vector store setup (Qdrant), and a hybrid retriever.

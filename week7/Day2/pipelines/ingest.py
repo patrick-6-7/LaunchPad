@@ -60,11 +60,6 @@ print("cleaned Documents saved successfully.")
 
 
 ##>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> chunking documents <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
-
-#use all_documents from above or load from cleaned_documents.pkl
-# with open(cleaned_data_path, "rb") as f:
-#     all_documents = pickle.load(f)
-
 chunked_documents = split_documents(all_documents, chunk_tokens=800, overlap_tokens=150)
 
 chunked_data_path = os.path.join(CURR_DIR, "../data/Chunked/chunked_documents.pkl")

@@ -1,5 +1,18 @@
 # Multi-RAG System Interface
 
+## CAUTION: 
+```
+Before Running Day5 Read And Execute Day 2, 3 & 4 ReadMe And Code For Better Understanding.
+
+This Project Will Only Run On Linux Ubuntu Distribution.
+If You Really Want To Run This On Windows Go Ahed.
+Difficulties You Will Face:
+1. .venv setup is differrent from linux .venv setup.
+2. Download WSL(windows sub-system for linux) For Running Docker.
+3. Download Pytesseract Model Locally For OCR Extraction, Linux Alread Has This.
+```
+
+## FIX: I Will Soon Docorize This Project Enabling It To Run On Windows 
 This Streamlit application integrates three RAG systems:
 
 ## Features
@@ -26,15 +39,38 @@ This Streamlit application integrates three RAG systems:
 
 1. **Activate virtual environment**:
    ```bash
-   source /home/prateek/Prateek/LaunchPad/week7/.venv/bin/activate
+   - install python -version 3.12.3
+   - py -3.12 -m venv .venv
+   - (for linux) source /home/prateek/Prateek/LaunchPad/week7/.venv/bin/activate
+   - (for windows) .\.venv\Scripts\Activate.ps1
    ```
 
 2. **Install dependencies** (if not already installed):
    ```bash
-   pip install -r requirements.txt
+   python -m pip install -r requirements.txt
    ```
 
-3. **Ensure services are running**:
+3. **Ensure .env files**:
+   ```
+   env in Day2 folder:
+      GROQ_API_KEY="api_key"
+      GROQ_MODEL=llama-3.3-70b-versatile
+      qdranturl=http://localhost:6333
+
+   env in Day3 folder:
+      qdranturl=http://localhost:6344
+
+   env in Day4 folder:
+      PG_DATABASE=week7Day4
+      PG_USER=prateek
+      PG_PASSWORD=prateek
+      PG_HOST=localhost
+      PG_PORT=5432
+
+      GROQ_API_KEY=gsk_1tq0sj4
+      GROQ_MODEL=llama-3.3-70b-versatile
+   ```
+4. **Ensure services are running**:
    ```bash
    # Start Qdrant (for Day2 and Day3)
    cd ../Day2
@@ -45,9 +81,9 @@ This Streamlit application integrates three RAG systems:
    docker compose up -d
    ```
 
-4. **Run the Streamlit app**:
+5. **Run the Streamlit app**:
    ```bash
-   streamlit run deployment/app.py
+   python -m streamlit run Day5/deployment/app.py
    ```
 
 ## Usage

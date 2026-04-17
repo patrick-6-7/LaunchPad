@@ -5,4 +5,4 @@ services:
       - "6344:6333"
       - "6355:6334"
     volumes:
-      - /home/prateek/Prateek/LaunchPad/week7/Day3/data/vectorStore:/qdrant/storage
+      - ./data/vectorStore:/qdrant/storage
